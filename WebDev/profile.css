@@ -1,0 +1,93 @@
+:root {
+    --primary: red;
+}
+
+p {
+    color: var(--primary);
+}
+p:not(.intro) { 
+    color: gray; } 
+
+.para-one {
+    color: blueviolet;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.para-id {
+    color: aqua;
+
+}
+
+nav a {
+    color: burlywood;
+    text-decoration: none;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: brown;
+}
+
+button {
+    background-color: pink;
+    color: black;
+}
+
+button:hover {
+    background-color: hotpink;
+    color: white;
+}
+
+ul>li {
+    color: black;
+}
+
+ol>li {
+    color: blueviolet;
+}
+
+input[type="email"] {
+    border-color: red;
+}
+
+input:focus {
+    border-color: yellow;
+    border: 2px solid red;
+
+}
+
+.cards {
+    margin-top: 10px;
+    border: 2px solid red;
+    border-radius: 15px;
+    border-style: dotted;
+    padding: 15px;
+    width: fit-content;
+    height: fit fit-content;
+    margin: 0 auto;
+}
+
+li:nth-child(odd) {
+    color: green;
+}
+.a{
+    display:none;
+    background-color: blueviolet;
+
+}
+.rel{
+    border: 2px solid red;
+    position: relative;
+}
+
+.close{
+    position: absolute;
+    top: 0;
+    right: 30px;
+}
+

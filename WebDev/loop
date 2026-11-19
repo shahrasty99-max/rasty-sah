@@ -1,0 +1,15 @@
+const students = ["Ram", "Sita", "Hari"];
+for (let i = 0; i < students.length; i++) {
+  
+}
+
+for (let i = 0; i < 10; i++) {
+  if (i === 5) break;
+  console.log(i);
+}
+
+for (let i = 0; i < 6; i++) {
+  if (i === 3) continue;
+  console.log(i);
+}
+
